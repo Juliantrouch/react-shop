@@ -1,0 +1,1 @@
+import '@testing-library/jest-dom'; // Extra-Prüfungen wie toBeInTheDocument
